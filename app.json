@@ -1,0 +1,49 @@
+{
+  "name": "NextHire AI",
+  "description": "An AI-powered interview preparation platform built with Python Flask and IBM watsonx.ai Granite models. It provides personalized mock interviews, resume-based interview questions, study plans, performance analytics, and AI-powered interview feedback.",
+  "repository": "https://github.com/YOUR_GITHUB_USERNAME/NextHire-AI",
+  "logo": "",
+  "keywords": [
+    "python",
+    "flask",
+    "ibm",
+    "watsonx",
+    "granite",
+    "ai",
+    "interview",
+    "mock-interview",
+    "resume",
+    "career",
+    "bootstrap",
+    "machine-learning"
+  ],
+  "website": "",
+  "success_url": "/",
+  "env": {
+    "IBM_API_KEY": {
+      "description": "IBM Cloud API Key"
+    },
+    "IBM_PROJECT_ID": {
+      "description": "IBM watsonx.ai Project ID"
+    },
+    "IBM_WATSONX_URL": {
+      "description": "IBM watsonx.ai Endpoint URL",
+      "value": "https://us-south.ml.cloud.ibm.com"
+    },
+    "GRANITE_MODEL_ID": {
+      "description": "IBM Granite Model ID",
+      "value": "ibm/granite-3-3-8b-instruct"
+    },
+    "FLASK_SECRET_KEY": {
+      "description": "Flask Secret Key"
+    },
+    "FLASK_ENV": {
+      "description": "Flask Environment",
+      "value": "production"
+    },
+    "FLASK_DEBUG": {
+      "description": "Enable Flask Debug Mode",
+      "value": "False"
+    }
+  }
+}

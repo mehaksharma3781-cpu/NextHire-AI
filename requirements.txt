@@ -1,0 +1,32 @@
+# ============================================================
+# NextHire AI — Python Dependencies
+# Python 3.9+ compatible
+#
+# Install with:  pip install -r requirements.txt
+# ============================================================
+
+# ── Web framework ─────────────────────────────────────────
+flask>=2.3.0
+flask-session>=0.5.0
+Werkzeug>=2.3.0
+
+# ── Environment variables ─────────────────────────────────
+python-dotenv>=1.0.0
+
+# ── IBM watsonx.ai — pure-requests REST client ───────────
+# ibm_compat.py in this project calls the watsonx REST API
+# directly using only the requests library (no SDK needed).
+# This avoids the Python 3.9 / numpy binary incompatibility
+# of ibm-watson-machine-learning and the Python 3.10+
+# requirement of ibm-watsonx-ai>=1.1.
+requests>=2.28.0
+
+# ── PDF parsing ───────────────────────────────────────────
+PyPDF2>=3.0.1
+pdfplumber>=0.10.0
+
+# ── Production WSGI server ────────────────────────────────
+gunicorn>=21.0.0
+
+# ── Utilities ─────────────────────────────────────────────
+python-dateutil>=2.9.0
